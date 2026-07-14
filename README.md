@@ -1,0 +1,2 @@
+# netflix_data_analysis
+This dataset provides data on the movies and TV shows available on Netflix, a popular streaming service. You can use this dataset to discover the movies and TV shows available on Netflix, as well as their title, type, director, cast, country, date added, release year, rating, duration, genre and description.  Everything in this dataset is easy to follow, because this topic and this website is one of the most importance one in the world.  So, enjoy coding on this Dataset and share your talents. 
