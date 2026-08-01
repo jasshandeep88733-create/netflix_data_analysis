@@ -754,20 +754,20 @@ if df is not None:
 
         st.markdown("---")
 
-        # Geographic Filters Section
-        st.subheader("Geographic Filters")
+        # # Geographic Filters Section
+        # st.subheader("Geographic Filters")
 
-        if 'country' in df_viz.columns:
-            all_countries = sorted(set(explode_comma_column(df_viz['country'])))
-            selected_countries = st.multiselect(
-                "Select Countries",
-                all_countries,
-                help="Filter by country of production (multiple selection allowed)"
-            )
-        else:
-            selected_countries = []
+        # if 'country' in df_viz.columns:
+        #     all_countries = sorted(set(explode_comma_column(df_viz['country'])))
+        #     selected_countries = st.multiselect(
+        #         "Select Countries",
+        #         all_countries,
+        #         help="Filter by country of production (multiple selection allowed)"
+        #     )
+        # else:
+        #     selected_countries = []
 
-        st.markdown("---")
+        # st.markdown("---")
 
         # Rating & Release Filters Section
         st.subheader("Rating & Release Filters")
@@ -823,7 +823,7 @@ if df is not None:
         st.session_state.filters_applied = True
         st.session_state.applied_types = selected_types
         st.session_state.applied_genres = selected_genres
-        st.session_state.applied_countries = selected_countries
+        # st.session_state.applied_countries = selected_countries
         st.session_state.applied_ratings = selected_ratings
         st.session_state.applied_year_range = year_range
 
